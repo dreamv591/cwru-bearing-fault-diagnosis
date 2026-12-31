@@ -1,0 +1,11 @@
+﻿样本序号,crest_factor=中,crest_factor=低,crest_factor=高,fc=中,fc=低,fc=高,freq_std=中,freq_std=低,freq_std=高,impulse_factor=中,impulse_factor=低,impulse_factor=高,kurtosis=中,kurtosis=低,kurtosis=高,rms=中,rms=低,rms=高,状态=B_007,状态=B_014,状态=B_021,状态=IR_007,状态=IR_014,状态=IR_021,状态=Normal,状态=OR_007,状态=OR_014,状态=OR_021
+1,False,True,False,False,True,False,False,True,False,False,True,False,False,True,False,False,True,False,False,False,False,False,False,False,True,False,False,False
+2,True,False,False,False,True,False,False,True,False,True,False,False,False,True,False,False,True,False,False,False,False,False,False,False,True,False,False,False
+3,False,True,False,False,True,False,False,True,False,False,True,False,False,True,False,False,True,False,False,False,False,False,False,False,True,False,False,False
+4,False,True,False,False,True,False,False,True,False,False,True,False,False,True,False,False,True,False,False,False,False,False,False,False,True,False,False,False
+5,False,True,False,False,True,False,False,True,False,False,True,False,False,True,False,False,True,False,False,False,False,False,False,False,True,False,False,False
+6,False,True,False,False,True,False,False,True,False,False,True,False,False,True,False,False,True,False,False,False,False,False,False,False,True,False,False,False
+7,False,True,False,False,True,False,False,True,False,False,True,False,False,True,False,False,True,False,False,False,False,False,False,False,True,False,False,False
+8,False,True,False,False,True,False,False,True,False,False,True,False,False,True,False,False,True,False,False,False,False,False,False,False,True,False,False,False
+9,False,True,False,False,True,False,False,True,False,False,True,False,False,True,False,False,True,False,False,False,False,False,False,False,True,False,False,False
+10,False,True,False,False,True,False,False,True,False,False,True,False,False,True,False,False,True,False,False,False,False,False,False,False,True,False,False,False

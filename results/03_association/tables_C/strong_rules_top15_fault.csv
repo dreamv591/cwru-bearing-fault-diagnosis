@@ -1,0 +1,16 @@
+﻿规则,前件,后件,支持度,置信度,提升度,前件支持度,后件支持度,杠杆率,确信度
+freq_std=中 且 kurtosis=高 且 rms=高 → 状态=OR_021,freq_std=中 且 kurtosis=高 且 rms=高,状态=OR_021,0.088,1.0,10.0,0.088,0.1,0.07919999999999999,inf
+fc=高 且 freq_std=高 且 rms=低 → 状态=OR_014,fc=高 且 freq_std=高 且 rms=低,状态=OR_014,0.072,1.0,10.0,0.072,0.1,0.0648,inf
+fc=高 且 freq_std=高 且 kurtosis=低 → 状态=OR_014,fc=高 且 freq_std=高 且 kurtosis=低,状态=OR_014,0.07,1.0,10.0,0.07,0.1,0.063,inf
+fc=高 且 freq_std=高 且 impulse_factor=低 → 状态=OR_014,fc=高 且 freq_std=高 且 impulse_factor=低,状态=OR_014,0.068,1.0,10.0,0.068,0.1,0.061200000000000004,inf
+crest_factor=低 且 fc=高 且 freq_std=高 → 状态=OR_014,crest_factor=低 且 fc=高 且 freq_std=高,状态=OR_014,0.067,1.0,10.0,0.067,0.1,0.060300000000000006,inf
+crest_factor=中 且 fc=高 且 kurtosis=高 → 状态=OR_007,crest_factor=中 且 fc=高 且 kurtosis=高,状态=OR_007,0.058,1.0,10.0,0.058,0.1,0.0522,inf
+fc=中 且 freq_std=低 且 kurtosis=中 → 状态=IR_021,fc=中 且 freq_std=低 且 kurtosis=中,状态=IR_021,0.045,1.0,10.0,0.045,0.1,0.0405,inf
+fc=高 且 freq_std=中 且 rms=高 → 状态=OR_021,fc=高 且 freq_std=中 且 rms=高,状态=OR_021,0.043,1.0,10.0,0.043,0.1,0.0387,inf
+fc=中 且 freq_std=中 且 kurtosis=低 且 rms=中 → 状态=B_007,fc=中 且 freq_std=中 且 kurtosis=低 且 rms=中,状态=B_007,0.036,1.0,10.0,0.036,0.1,0.0324,inf
+crest_factor=高 且 fc=中 且 freq_std=中 且 rms=高 → 状态=OR_021,crest_factor=高 且 fc=中 且 freq_std=中 且 rms=高,状态=OR_021,0.036,1.0,10.0,0.036,0.1,0.0324,inf
+fc=中 且 freq_std=中 且 impulse_factor=高 且 rms=高 → 状态=OR_021,fc=中 且 freq_std=中 且 impulse_factor=高 且 rms=高,状态=OR_021,0.036,1.0,10.0,0.036,0.1,0.0324,inf
+crest_factor=低 且 fc=中 且 freq_std=中 且 rms=中 → 状态=B_007,crest_factor=低 且 fc=中 且 freq_std=中 且 rms=中,状态=B_007,0.034,1.0,10.0,0.034,0.1,0.030600000000000002,inf
+fc=高 且 impulse_factor=中 且 kurtosis=高 → 状态=OR_007,fc=高 且 impulse_factor=中 且 kurtosis=高,状态=OR_007,0.034,1.0,10.0,0.034,0.1,0.030600000000000002,inf
+fc=中 且 freq_std=中 且 impulse_factor=低 且 rms=中 → 状态=B_007,fc=中 且 freq_std=中 且 impulse_factor=低 且 rms=中,状态=B_007,0.033,1.0,10.0,0.033,0.1,0.0297,inf
+fc=中 且 freq_std=高 且 kurtosis=高 → 状态=IR_014,fc=中 且 freq_std=高 且 kurtosis=高,状态=IR_014,0.033,1.0,10.0,0.033,0.1,0.0297,inf

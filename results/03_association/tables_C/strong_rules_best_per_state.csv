@@ -1,0 +1,11 @@
+﻿规则,前件,后件,支持度,置信度,提升度,前件支持度,后件支持度,杠杆率,确信度
+freq_std=低 且 rms=低 → 状态=Normal,freq_std=低 且 rms=低,状态=Normal,0.1,1.0,10.0,0.1,0.1,0.09,inf
+fc=低 且 freq_std=高 且 impulse_factor=中 且 kurtosis=中 且 rms=中 → 状态=IR_007,fc=低 且 freq_std=高 且 impulse_factor=中 且 kurtosis=中 且 rms=中,状态=IR_007,0.051,0.9622641509433962,9.622641509433961,0.053,0.1,0.0457,23.850000000000005
+fc=中 且 freq_std=中 且 kurtosis=低 且 rms=中 → 状态=B_007,fc=中 且 freq_std=中 且 kurtosis=低 且 rms=中,状态=B_007,0.036,1.0,10.0,0.036,0.1,0.0324,inf
+crest_factor=中 且 fc=高 且 kurtosis=高 → 状态=OR_007,crest_factor=中 且 fc=高 且 kurtosis=高,状态=OR_007,0.058,1.0,10.0,0.058,0.1,0.0522,inf
+fc=中 且 freq_std=高 且 kurtosis=高 → 状态=IR_014,fc=中 且 freq_std=高 且 kurtosis=高,状态=IR_014,0.033,1.0,10.0,0.033,0.1,0.0297,inf
+fc=低 且 freq_std=高 且 kurtosis=中 且 rms=低 → 状态=B_014,fc=低 且 freq_std=高 且 kurtosis=中 且 rms=低,状态=B_014,0.032,0.7111111111111111,7.111111111111111,0.045,0.1,0.0275,3.115384615384616
+fc=高 且 freq_std=高 且 rms=低 → 状态=OR_014,fc=高 且 freq_std=高 且 rms=低,状态=OR_014,0.072,1.0,10.0,0.072,0.1,0.0648,inf
+fc=中 且 freq_std=低 且 kurtosis=中 → 状态=IR_021,fc=中 且 freq_std=低 且 kurtosis=中,状态=IR_021,0.045,1.0,10.0,0.045,0.1,0.0405,inf
+fc=中 且 freq_std=高 且 kurtosis=中 → 状态=B_021,fc=中 且 freq_std=高 且 kurtosis=中,状态=B_021,0.033,0.9705882352941176,9.705882352941176,0.034,0.1,0.0296,30.599999999999994
+freq_std=中 且 kurtosis=高 且 rms=高 → 状态=OR_021,freq_std=中 且 kurtosis=高 且 rms=高,状态=OR_021,0.088,1.0,10.0,0.088,0.1,0.07919999999999999,inf

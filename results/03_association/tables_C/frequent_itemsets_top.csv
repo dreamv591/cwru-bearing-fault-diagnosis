@@ -1,0 +1,21 @@
+﻿itemsets_text,support
+rms=低,0.334
+fc=低,0.334
+impulse_factor=低,0.334
+kurtosis=低,0.334
+freq_std=低,0.334
+crest_factor=低,0.334
+crest_factor=高,0.333
+rms=高,0.333
+impulse_factor=中,0.333
+crest_factor=中,0.333
+rms=中,0.333
+kurtosis=中,0.333
+impulse_factor=高,0.333
+freq_std=中,0.333
+freq_std=高,0.333
+kurtosis=高,0.333
+fc=高,0.333
+fc=中,0.333
+crest_factor=低 且 impulse_factor=低,0.33
+impulse_factor=低 且 kurtosis=低,0.309
